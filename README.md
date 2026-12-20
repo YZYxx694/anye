@@ -4,7 +4,7 @@
 
 ## 安装
 
-下载 [岸页 0.6 Release APK](./anye-0.6-release.apk)，在安卓设备上打开安装。按系统提示为打开 APK 的应用授予安装权限。
+打开 [岸页 v0.6 发布页](https://github.com/YZYxx694/anye/releases/tag/v0.6)，在 **Assets** 中下载 `anye-0.6-release.apk`。在安卓设备上打开该文件，按系统提示完成安装。
 
 如果手机上已有调试版，Android 会因为签名不同而拒绝覆盖安装。卸载调试版会删除它的书库副本和阅读进度。请先确认原始书籍文件仍可访问，再卸载并安装 Release 版。
 
