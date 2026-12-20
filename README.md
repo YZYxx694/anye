@@ -18,10 +18,10 @@
 
 ## 构建
 
-解压 [源码包](./anye-0.6-source.zip)，在 Android Studio 打开其中的 `anye` 目录。项目使用 JDK 17、Android SDK 35、Android Gradle Plugin 8.7.3 和 Gradle 8.9。
+克隆或下载本仓库的源码，在 Android Studio 打开仓库根目录。项目使用 JDK 17、Android SDK 35、Android Gradle Plugin 8.7.3 和 Gradle 8.9。
 
 在 Android Studio 中同步 Gradle 后，点 Run 可运行调试版。用配置好的命令行工具运行 `gradle :app:assembleRelease` 可生成未签名的 Release APK。分发前请使用自己的发布密钥签名。已分发的 Release 版需要使用同一把密钥签署后续更新。
 
 ## 许可证
 
-当前仓库尚未授予开源许可证。
+本项目采用 [MIT 许可证](./LICENSE)。
